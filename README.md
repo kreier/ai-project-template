@@ -29,3 +29,10 @@ templates from the actual implementation.
 
 The files are deliberately separated so that an agent can load the amount
 of context appropriate to the task.
+
+## Quick Start
+
+1. Copy the five Markdown files into your repository.
+2. Ask an AI coding agent to inspect the repository and initialize them.
+3. Review the generated documentation.
+4. Start future sessions with your task; the repository provides the context.
