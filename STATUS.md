@@ -1,5 +1,7 @@
 # Current Status
 
+Last updated: YYYY-MM-DD
+
 This document describes the current state of the project.
 
 It is intentionally separate from:

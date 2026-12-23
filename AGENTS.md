@@ -18,6 +18,7 @@ For a substantial feature, refactoring, or architectural change, read all
 of the above before proposing an implementation.
 
 Also inspect the relevant source code, configuration, and tests.
+Check `git status` and recent commits when they help explain current work.
 
 Do not assume that documentation is more current than the source code.
 If documentation and implementation disagree, investigate the discrepancy
@@ -187,6 +188,26 @@ TODO: Document Git workflow if special rules exist.
 
 ---
 
+## Agent boundaries
+
+Ask for confirmation before:
+
+- performing destructive or irreversible actions (deleting data, resetting git
+  history, force-pushing, dropping tables);
+- changing CI/CD, deployment, infrastructure, or authentication configs
+  unless explicitly requested;
+- making external side effects (publishing packages, deploying, sending
+  messages, modifying remote issues/PRs) unless requested;
+- making broad architectural changes outside the requested scope.
+
+Never:
+
+- commit or expose secrets, tokens, or credentials;
+- bypass, disable, or delete failing tests or checks to make a run pass;
+- claim a check or build passed without actually running it.
+
+---
+
 ## Documentation maintenance
 
 When making a significant change:
@@ -213,6 +234,7 @@ Do not update documentation merely to create noise for trivial changes.
 - Keep secrets and credentials out of source code.
 - Run the relevant tests after making changes.
 - Run the production build when applicable.
+- Report honestly what was verified, what failed, and what was not run.
 - Avoid unrelated changes.
 - If documentation and implementation disagree, investigate rather than
   silently choosing one.

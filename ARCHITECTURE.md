@@ -23,7 +23,7 @@ TODO: Describe the overall architecture.
 ## System diagram
 
 <!--
-Use a simple text/ASCII diagram where useful.
+Use a simple ASCII diagram or a Mermaid block where useful.
 
 Example:
 
